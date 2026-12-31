@@ -30,14 +30,15 @@
     }
     .media-item {
       display: block;
-      margin: 1rem auto;
-      max-width: 100%;
+      margin: 1.25rem auto;
+      width: 100%;
+      max-width: 560px;
       height: auto;
       border-radius: 8px;
     }
     .drive-frame {
       display: block;
-      margin: 1rem auto;
+      margin: 1.25rem auto;
       width: 100%;
       max-width: 560px;
       height: 360px;
@@ -55,34 +56,25 @@
     <iframe
       id="gdrive-1"
       class="drive-frame"
-      title="範例圖片或動畫 1"
+      title="範例圖片 1"
       allow="autoplay; fullscreen"
     ></iframe>
 
-    <img id="gh-1" class="media-item" alt="GitHub 附件圖片 1">
-
-    <iframe
-      id="gdrive-2"
-      class="drive-frame"
-      title="範例圖片或動畫 2"
-      allow="autoplay; fullscreen"
-    ></iframe>
-
-    <img id="gh-2" class="media-item" alt="GitHub 附件圖片 2">
+    <video
+      class="media-item"
+      src="mango.mp4"
+      autoplay
+      loop
+      muted
+      playsinline
+      controls
+    ></video>
   </div>
 
   <script>
     const driveHost = "drive." + "google.com";
-    const ghHost = "git" + "hub.com";
-
     document.getElementById("gdrive-1").src =
       "https://" + driveHost + "/file/d/1Ij3xTuHDeNeGKOsZXeyzdfDLgsCAGxQk/preview";
-    document.getElementById("gh-1").src =
-      "https://" + ghHost + "/user-attachments/assets/f68eb047-6333-4728-838d-f33121afeba8";
-    document.getElementById("gdrive-2").src =
-      "https://" + driveHost + "/file/d/1WRMuWjTssAg5_5WKE1WKjPx0P8uCIx-v/preview";
-    document.getElementById("gh-2").src =
-      "https://" + ghHost + "/user-attachments/assets/6b835781-cf1e-46a2-9c78-20e19e280857";
   </script>
 </body>
 </html>
