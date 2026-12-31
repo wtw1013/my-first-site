@@ -35,6 +35,16 @@
       height: auto;
       border-radius: 8px;
     }
+    .drive-frame {
+      display: block;
+      margin: 1rem auto;
+      width: 100%;
+      max-width: 560px;
+      height: 360px;
+      border: 0;
+      border-radius: 8px;
+      background: #f8fafc;
+    }
   </style>
 </head>
 <body>
@@ -42,9 +52,22 @@
     <h1>你好，歡迎來到我的網站！</h1>
     <p>這是透過 GitHub Pages 免費架設的個人網頁。</p>
 
-    <img id="gdrive-1" class="media-item" alt="範例圖片顯示" width="300">
+    <iframe
+      id="gdrive-1"
+      class="drive-frame"
+      title="範例圖片或動畫 1"
+      allow="autoplay; fullscreen"
+    ></iframe>
+
     <img id="gh-1" class="media-item" alt="GitHub 附件圖片 1">
-    <img id="gdrive-2" class="media-item" alt="範例動畫或圖片 2" width="300">
+
+    <iframe
+      id="gdrive-2"
+      class="drive-frame"
+      title="範例圖片或動畫 2"
+      allow="autoplay; fullscreen"
+    ></iframe>
+
     <img id="gh-2" class="media-item" alt="GitHub 附件圖片 2">
   </div>
 
@@ -53,11 +76,11 @@
     const ghHost = "git" + "hub.com";
 
     document.getElementById("gdrive-1").src =
-      "https://" + driveHost + "/thumbnail?id=1Ij3xTuHDeNeGKOsZXeyzdfDLgsCAGxQk&sz=w1000";
+      "https://" + driveHost + "/file/d/1Ij3xTuHDeNeGKOsZXeyzdfDLgsCAGxQk/preview";
     document.getElementById("gh-1").src =
       "https://" + ghHost + "/user-attachments/assets/f68eb047-6333-4728-838d-f33121afeba8";
     document.getElementById("gdrive-2").src =
-      "https://" + driveHost + "/thumbnail?id=1WRMuWjTssAg5_5WKE1WKjPx0P8uCIx-v&sz=w1000";
+      "https://" + driveHost + "/file/d/1WRMuWjTssAg5_5WKE1WKjPx0P8uCIx-v/preview";
     document.getElementById("gh-2").src =
       "https://" + ghHost + "/user-attachments/assets/6b835781-cf1e-46a2-9c78-20e19e280857";
   </script>
